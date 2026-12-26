@@ -1,0 +1,5 @@
+company,domain,contact_name,email,title,notes,phone,country,industry
+Basecamp,https://www.basecamp.com/,Test One,test.one@example.com,CEO,fake contact,,USA,Software
+Basecamp,basecamp.com,Info Desk,info@example.com,,duplicate with generic email,,USA,Software
+Buffer,buffer.com,Test Two,test.two@example.org,Head of Marketing,fake contact,,USA,Software
+Junk Co,junk.example,,noreply@junk.example,,should be filtered out,,USA,Software

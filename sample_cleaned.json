@@ -1,0 +1,40 @@
+[
+  {
+    "company": "Basecamp",
+    "domain": "basecamp.com",
+    "contact_name": "Test One",
+    "email": "test.one@example.com",
+    "title": "CEO",
+    "phone": "",
+    "country": "USA",
+    "industry": "Software",
+    "notes": "fake contact",
+    "industry_llm": "Software",
+    "score": 9,
+    "tier": "A",
+    "reason": "Highly trusted and well-established company in the software industry.",
+    "hook": "Hi Test, \n\nBasecamp's 20 million users are a testament to the effectiveness of their all-in-one workspace solution.\n\nWe build AI automations that save sales teams manual research time.",
+    "signal": "Basecamp | Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide. | We’d like to use cookies to help understand if our ads are working or not.",
+    "status": "OK",
+    "llm_error": ""
+  },
+  {
+    "company": "Buffer",
+    "domain": "buffer.com",
+    "contact_name": "Test Two",
+    "email": "test.two@example.org",
+    "title": "Head of Marketing",
+    "phone": "",
+    "country": "USA",
+    "industry": "Software",
+    "notes": "fake contact",
+    "industry_llm": "Software",
+    "score": 9,
+    "tier": "A",
+    "reason": "Founding CEO, not Head of Marketing",
+    "hook": "Hi Test, I noticed Buffer's website mentions they support a wide range of platforms, and I'd love to explore how our AI automation solutions can help streamline your social media management process.",
+    "signal": "Buffer: Social media management for everyone | Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more. | Works with every platform you post to, and plugs into your favorite tools",
+    "status": "OK",
+    "llm_error": ""
+  }
+]

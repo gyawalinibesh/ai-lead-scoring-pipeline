@@ -1,0 +1,7 @@
+﻿company,domain,contact_name,email,title,phone,country,industry,notes,industry_llm,score,tier,reason,hook,signal,status,llm_error
+"Basecamp","basecamp.com","Test One","test.one@example.com","CEO","","USA","Software","fake contact","Software","9","A","Highly trusted and well-established company in the software industry.","Hi Test, 
+
+Basecamp's 20 million users are a testament to the effectiveness of their all-in-one workspace solution.
+
+We build AI automations that save sales teams manual research time.","Basecamp | Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide. | We’d like to use cookies to help understand if our ads are working or not.","OK",""
+"Buffer","buffer.com","Test Two","test.two@example.org","Head of Marketing","","USA","Software","fake contact","Software","9","A","Founding CEO, not Head of Marketing","Hi Test, I noticed Buffer's website mentions they support a wide range of platforms, and I'd love to explore how our AI automation solutions can help streamline your social media management process.","Buffer: Social media management for everyone | Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more. | Works with every platform you post to, and plugs into your favorite tools","OK",""
